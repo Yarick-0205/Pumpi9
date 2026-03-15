@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pumpi</title>
+
+    <link rel="stylesheet" href="about_us.css" />
+
+    <!-- Иконки для PWA -->
+    <link rel="icon" href="Логотип/Логотип2 .5.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="icon-512.png" />
+</head>
+
+<body class="body">
+    <header class="header">
+
+        <div class="container_header1">
+            <div class="container_container1">
+                <img src="Логотип/Логотип2.png" alt="Лого" class="header_img">
+                <p class="header_text1">Pumpi</p>
+            </div>
+            <div class="container_header2">
+                <h2 class="header_title2">WANNA GOOD MUSIC</h2>
+                <p class="header_text2">then join us</p>
+            </div>
+            <ul class="header_list">
+                <li class="header_item"><a href="index.html">Главная</a></li>
+                <li class="header_item"><a href="favorites.html">Избранное</a></li>
+                <li class="header_item"><a href="about_us.html">О нас</a></li>
+                <li class="header_item"><a href="index_rd.html">Радио</a></li>
+            </ul>
+        </div>
+
+    </header>
+    <main class="main">
+        <section class="main_section1">
+            <div class="container_main1">
+                <div class="container_main2">
+                    <h1 class="main_title1">Pumpi</h1>
+                    <p class="main_text1">Музыкальный сервис , который позволит вам слушить ваши любимый треки .</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+
+
+
+    <footer class="footer">
+        <ul class="footer_list">
+            <li class="footer_item">
+                <form action="index.html">
+                    <button class="btn_footer">
+                        <img src="Фото/Логотип2.png" alt="Главная" class="footer_img" />
+                        <p class="footer_text">Главная</p>
+                    </button>
+                </form>
+            </li>
+            <li class="footer_item">
+                <form action="favorites.html">
+                    <button class="btn_footer">
+                        <img src="Фото/like2.png" alt="Избранное" class="footer_img" />
+                        <p class="footer_text">Избранное</p>
+                    </button>
+                </form>
+            </li>
+            <li class="footer_item">
+                <form action="about_us.html">
+                    <button class="btn_footer">
+                        <img src="Фото/history2.png" alt="История" class="footer_img" />
+                        <p class="footer_text">О нас</p>
+                    </button>
+                </form>
+            </li>
+        </ul>
+    </footer>
+
+<script>
+    function renderHistory() {
+  const historyKey = 'musicHistory';
+  const history = JSON.parse(localStorage.getItem(historyKey)) || [];
+  
+  const container = document.getElementById('historyContainer');
+  container.innerHTML = '';
+
+  history.forEach(track => {
+    const trackElem = document.createElement('div');
+    trackElem.textContent = track.name;
+    container.appendChild(trackElem);
+  });
+}
+</script>
+</body>
+</html>
